@@ -1,0 +1,36 @@
+.geolocation-container {
+  margin-bottom: 20px;
+}
+
+.geolocation-button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.geolocation-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.geolocation-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.geolocation-error {
+  margin-top: 8px;
+  color: #c33;
+  text-align: center;
+}
+
+.dark-mode .geolocation-error {
+  color: #ff6b6b;
+}
